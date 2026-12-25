@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-24",
+  "sample": true,
+  "records": [
+    {
+      "date": "2026-12-24",
+      "code": "示例A",
+      "name": "示例标的A",
+      "industry": "示例行业",
+      "period": "monthly",
+      "model_label": "示例口径",
+      "metric": "示例指标",
+      "value": 12.3,
+      "status": "达标",
+      "flags": [],
+      "note": "格式示例，虚构占位数据，不对应任何真实标的或参数"
+    },
+    {
+      "date": "2026-12-24",
+      "code": "示例B",
+      "name": "示例标的B",
+      "industry": "示例行业",
+      "period": "monthly",
+      "model_label": "示例口径",
+      "metric": "示例指标",
+      "value": 24.6,
+      "status": "临界",
+      "flags": [],
+      "note": "格式示例，虚构占位数据，不对应任何真实标的或参数"
+    },
+    {
+      "date": "2026-12-24",
+      "code": "示例C",
+      "name": "示例标的C",
+      "industry": "示例行业",
+      "period": "monthly",
+      "model_label": "示例口径",
+      "metric": "示例指标",
+      "value": 68.9,
+      "status": "未达标",
+      "flags": ["示例风险提示"],
+      "note": "格式示例，虚构占位数据，不对应任何真实标的或参数"
+    }
+  ]
+}
