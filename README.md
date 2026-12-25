@@ -30,18 +30,18 @@
 - **支付宝 SkillPay 公开货架（全部商品合集）**：[A股价值重估引擎货架](https://skillpay.alipay.com/public/value-investing)
 - **A股价值重估引擎（26 行业参数 + 10 年回测证据）**
   - 支付宝 SkillPay（订阅制 ¥29.9/月）：已上架 · [商品页](https://skillpay.alipay.com/shelf/product?productId=P0806000219803707&merchantId=2088522895244643)
-  - WorkBuddy 技能市场（订阅制 ¥39/月）：审核中，通过后补充链接
+  - WorkBuddy 技能市场（订阅制 ¥39/月）：已上架 · [商品页](https://www.workbuddy.cn/share/asset?shareCode=nyi3GXRjHGeRNUkS025ryP&sig=WWgejYzQIt6ao8T1)
 - **A股价值重估引擎 Lite（3 行业体验版）**
   - 支付宝 SkillPay（订阅制 ¥2.99/月）：已上架 · [商品页](https://skillpay.alipay.com/shelf/product?productId=P0806000219802102&merchantId=2088522895244643)
 - **A股首席价值官 Expert（WorkBuddy 专家）**
-  - WorkBuddy 专家市场更新审核中，通过后补充入口
+  - WorkBuddy 专家市场（一次性付费 ¥28）：已上架 · [商品页](https://www.workbuddy.cn/share/asset?shareCode=58ElYPkXfclo2DLC9QdMdm&sig=s1LiyBDWsQnMGT9B)
 
-> 说明：上架进度以平台审核为准，链接上线后会在本页更新。
+> 说明：以上商品均持续更新——行业参数、风险红旗清单、回测证据与数据口径随财报及参数复核持续迭代。上架与更新进度以平台审核为准。
 
 ## 更新计划
 
+- 产品参数、回测证据与商品简介持续随财报和参数复核更新
 - 不定期更新估值观测记录（以公开数据生成）
-- WorkBuddy Expert 上架后在此补充入口
 - 本仓库不存放、不提供任何模型源码、参数文件或可执行脚本
 
 ## 免责声明
